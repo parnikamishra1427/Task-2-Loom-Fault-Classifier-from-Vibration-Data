@@ -1,5 +1,11 @@
 # Loom Fault Classifier from Vibration Data
 
+
+### Situation
+
+Tantuvi Textiles runs about 40 power looms in three weaving halls in Ichalkaranji. For the next version of its loom-health model, the maintenance engineer wants to learn which features to compute from raw vibration. In September 2026 a technician recorded 2-second vibration clips with a handheld logger on 24 looms (8 per hall) and typed each loom's condition into a log sheet.
+
+
 ### Machine Learning Based Loom Fault Detection Using Audio Features
 
 An end-to-end machine learning project that analyzes loom vibration recordings and classifies machine operating conditions using audio signal features and a Random Forest classifier.
